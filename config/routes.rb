@@ -1,5 +1,6 @@
 Rails.application.routes.draw do
   get "pages/about"
- root to: redirect("/ideas")
- resources :ideas
+  root "pages#homepage"
+  resources :ideas
 end
+
