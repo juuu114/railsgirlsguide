@@ -12,11 +12,12 @@ gem "sprockets-rails"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", "~> 2.10"
 
- 
 gem "carrierwave"
 
+gem "mini_magick"
 
 gem "net-ssh"
+
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", "~> 7.2"
 
